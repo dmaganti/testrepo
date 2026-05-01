@@ -1,0 +1,5 @@
+Sample notes for git flow testing.
+
+- Created on the claude branch
+- Used to verify commit, push, and PR workflows
+- Safe to delete after testing
